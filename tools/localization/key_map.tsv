@@ -1,0 +1,385 @@
+# android resource name <TAB> key in the iOS string catalogue
+# --- App & navigation
+app_name	Chess Hub
+app_name_caps	CHESS HUB
+app_tagline	MASTER EVERY PUZZLE
+tab_home	tab.home
+tab_puzzles	tab.puzzles
+tab_favorites	tab.favorites
+tab_settings	tab.settings
+# --- Common
+common_ok	OK
+common_cancel	Cancel
+common_done	Done
+common_continue	Continue
+common_skip	Skip
+common_all	All
+common_solved	Solved
+common_unsolved	Unsolved
+common_saved	Saved
+common_puzzles	Puzzles
+common_puzzles_lowercase	puzzles
+common_moves	Moves
+common_rating	Rating
+common_popularity	Popularity
+common_progress	Progress
+common_themes	Themes
+common_favorites	Favorites
+common_number	%lld
+common_number_hash	#%lld
+common_fraction	%lld / %lld
+puzzle_number	Puzzle #%@
+puzzle_rating	Rating %lld
+puzzle_rating_text	Rating %@
+puzzle_moves_count	%lld move%@
+puzzles_count	%lld puzzle%@
+puzzles_count	%lld puzzles
+puzzles_loading	Loading puzzles…
+# --- Splash & onboarding
+onboarding_welcome_title	Welcome to\nChess Hub
+onboarding_welcome_subtitle	Your Tactical Training Ground
+onboarding_welcome_body	Sharpen your chess mind with hundreds of carefully curated puzzles across all skill levels.
+onboarding_train_title	Train Like\na Grandmaster
+onboarding_train_subtitle	Structured Puzzle Categories
+onboarding_train_body	From instant mate-in-one shots to complex five-move combinations. Every puzzle teaches you a new pattern.
+onboarding_favorites_title	Build Your\nFavorites
+onboarding_favorites_subtitle	Save & Revisit Anytime
+onboarding_favorites_body	Heart the puzzles you love most. Return to difficult positions until you've truly mastered them.
+onboarding_start	Start Solving
+# --- Home
+home_good_morning	Good morning
+home_good_afternoon	Good afternoon
+home_good_evening	Good evening
+home_subtitle	Train your tactical vision
+home_quick_challenge	Quick Challenge
+home_quick_challenge_subtitle	Jump right in
+home_ar_eyebrow	AUGMENTED REALITY
+home_ar_title	Play in AR
+home_ar_subtitle	Solve puzzles in your space
+home_daily_eyebrow	DAILY PUZZLE
+home_daily_completed	Completed today
+home_rush_eyebrow	PUZZLE RUSH
+home_rush_title	Time Attack
+home_rush_subtitle	3 minutes · 3 lives
+home_featured	Featured Categories
+home_featured_subtitle	Choose your challenge
+home_recent	Recently Solved
+home_recent_subtitle	Review what you learned
+home_recent_empty_title	No Solved Puzzles Yet
+home_recent_empty_subtitle	Solve your first puzzle to see it here
+# --- Library & lists
+library_search_placeholder	Search categories…
+library_pro	PRO
+library_find_by_id	Find Puzzle by ID
+library_find_by_id_body	Enter the puzzle ID to open it directly.
+library_puzzle_id	Puzzle ID
+library_search	Search
+library_not_found	No puzzle found with ID "%@".
+list_filter_by_rating	Filter by Rating
+list_all_levels	All Levels
+list_show_all	Show all puzzles
+list_empty	No puzzles found for %@ with current filter.
+# --- Favorites
+favorites_count	%lld saved puzzle%@
+favorites_empty_title	No Favorites Yet
+favorites_empty_body	Tap the heart icon on any puzzle\nto save it here for quick access.
+# --- Solver
+solver_white_to_move	White to move
+solver_black_to_move	Black to move
+solver_find_moves	Find %lld move%@
+solver_solved_title	Puzzle Solved!
+solver_solved_body	Excellent calculation
+solver_failed_title	Incorrect Move
+solver_failed_body	Study the position and try again
+# --- Puzzle Rush
+rush_title	Puzzle Rush
+rush_tagline	Time Attack Challenge
+rush_three_minutes	3 Minutes
+rush_three_minutes_body	Solve as many puzzles as you can
+rush_three_lives	3 Lives
+rush_three_lives_body	Three wrong moves and you're out
+rush_mate_challenges	Mate in 1–5 moves
+rush_high_score	High Score
+rush_high_score_body	Beat your personal best
+rush_start	Start Rush
+rush_leaderboard	Leaderboard
+rush_view_leaderboard	View Leaderboard
+ar_white_to_move	White to move!
+ar_black_to_move	Black to move!
+rush_game_over	Game Over
+rush_new_high_score	New High Score!
+rush_final_score	FINAL SCORE
+rush_solved_count	You solved %lld puzzle%@
+rush_play_again	Play Again
+rush_leaderboard_empty_title	No High Scores Yet
+rush_leaderboard_empty_body	Play Puzzle Rush to set your first score
+# --- Augmented Reality
+ar_camera_denied_title	Camera Access Needed
+ar_camera_denied_body	Chess Hub needs camera access to show chess puzzles in Augmented Reality. Please enable it in Settings.
+ar_instruction_scan	Move your device to detect a horizontal surface
+ar_instruction_place	Tap on the surface to place the chess board
+ar_instruction_dismiss	Dismiss instruction
+# --- Paywall
+paywall_title	Chess Hub Premium
+paywall_upgrade	Upgrade to Premium
+paywall_headline	Unlock every tactic. Master every endgame.
+paywall_unlock_all	Unlock all categories and features
+paywall_active_title	Premium Active
+paywall_active_body	You have unlimited access.
+paywall_trial_badge	7-DAY FREE TRIAL
+paywall_best_value	BEST VALUE
+paywall_per_month	PER MONTH
+paywall_per_year	PER YEAR
+paywall_lifetime	LIFETIME
+paywall_billed_monthly	Billed monthly
+paywall_billed_yearly	Billed yearly
+paywall_one_time	One-time purchase
+paywall_start_trial	Start 7-Day Free Trial
+paywall_terms_renews	%@. Auto-renews. Cancel anytime.
+paywall_terms_trial	7 days free, then %@. Auto-renews. Cancel anytime.
+paywall_terms_one_time	One-time purchase. No recurring fees.
+paywall_restore	Restore Purchases
+paywall_restore_empty_title	Nothing to Restore
+paywall_restore_empty_body	No active premium purchases were found on your Apple ID.
+paywall_loading	Loading products…
+paywall_unavailable	Products are unavailable right now. Please try again later.
+paywall_purchase_failed	Purchase Failed
+paywall_privacy	Privacy Policy
+paywall_terms	Terms of Use
+paywall_feature_puzzles	100K+ puzzles
+paywall_feature_categories	All 40 Puzzle Categories
+paywall_feature_categories_body	Mates, forks, pins, sacrifices and more.
+paywall_feature_category_count	40 puzzle categories
+paywall_feature_difficulty	6 difficulty levels
+paywall_feature_rush	Unlimited Puzzle Rush
+paywall_feature_rush_body	Beat your high score, again and again.
+paywall_feature_rush_time	Time attack: 3 min
+paywall_feature_favorites	Unlimited Favorites
+paywall_feature_favorites_body	Save any puzzle for later.
+paywall_feature_save	Save favorites
+paywall_feature_save_body	Quick access collection
+paywall_feature_progress	Track your progress
+paywall_feature_solutions	Step-by-step solutions
+# --- Settings
+settings_attributions	settings.attributions
+settings_auto_advance	settings.autoAdvance
+settings_auto_advance_description	settings.autoAdvance.description
+settings_board_theme	settings.boardTheme
+settings_board_theme_description	settings.boardTheme.description
+settings_cancel	settings.cancel
+settings_daily_reminder	settings.dailyReminder
+settings_daily_reminder_description	settings.dailyReminder.description
+settings_intro	settings.intro
+settings_intro_description	settings.intro.description
+settings_language	settings.language
+settings_language_description	settings.language.description
+settings_open_settings	settings.openSettings
+settings_notifications_denied_body	settings.permissionDenied.message
+settings_notifications_denied_title	settings.permissionDenied.title
+settings_piece_set	settings.pieceSet
+settings_piece_set_description	settings.pieceSet.description
+settings_rate_app	settings.rateApp
+settings_rate_app_description	settings.rateApp.description
+settings_reminder_time	settings.reminderTime
+settings_sound	settings.sound
+settings_sound_description	settings.sound.description
+settings_sound_failure	settings.sound.failure
+settings_sound_success	settings.sound.success
+settings_statistics	settings.statistics
+settings_statistics_description	settings.statistics.description
+settings_version	settings.version
+board_theme_classic	board_theme_classic
+board_theme_wood	board_theme_wood
+board_theme_walnut	board_theme_walnut
+board_theme_blue	board_theme_blue
+board_theme_tournament	board_theme_tournament
+board_theme_midnight	board_theme_midnight
+piece_set_cburnett	piece_set_cburnett
+piece_set_celtic	piece_set_celtic
+piece_set_chessnut	piece_set_chessnut
+piece_set_fantasy	piece_set_fantasy
+piece_set_kaneo	piece_set_kaneo
+piece_set_kosal	piece_set_kosal
+piece_set_merida	piece_set_merida
+piece_set_rhosgfx	piece_set_rhosgfx
+# --- Statistics
+statistics_title	statistics.title
+statistics_overall	statistics.overall
+statistics_puzzles_solved	statistics.puzzlesSolved
+statistics_solved	statistics.solved
+statistics_total	statistics.total
+statistics_favorites	statistics.favorites
+statistics_activity	statistics.activity
+statistics_activity_empty	statistics.activity.empty
+statistics_today	statistics.activity.today
+statistics_this_week	statistics.activity.thisWeek
+statistics_this_month	statistics.activity.thisMonth
+statistics_accuracy	statistics.accuracy
+statistics_accuracy_correct_moves	statistics.accuracy.correctMoves
+statistics_accuracy_hints_used	statistics.accuracy.hintsUsed
+statistics_range_all	statistics.accuracy.all
+statistics_range_hour	statistics.accuracy.hour
+statistics_range_day	statistics.accuracy.day
+statistics_range_week	statistics.accuracy.week
+statistics_range_month	statistics.accuracy.month
+statistics_immersive	statistics.immersive
+statistics_ar_title	statistics.immersive.ar.title
+statistics_ar_subtitle	statistics.immersive.ar.subtitle
+statistics_by_category	statistics.byCategory
+statistics_reset	statistics.resetProgress
+statistics_reset_title	statistics.resetProgress.title
+statistics_reset_message	statistics.resetProgress.message
+statistics_reset_confirm	statistics.resetProgress.confirm
+# --- Notifications & shortcuts
+notification_daily_title	notification.dailyPuzzle.title
+notification_daily_body	notification.dailyPuzzle.body
+shortcut_daily_long	Open Daily Puzzle
+shortcut_daily_description	Opens today's daily chess puzzle.
+shortcut_ar_long	Open Augmented Reality
+shortcut_ar_description	Opens a chess puzzle in Augmented Reality.
+shortcut_rush_long	Open Puzzle Rush
+shortcut_rush_description	Starts a Puzzle Rush time attack session.
+# --- Difficulty
+difficulty_beginner	Beginner
+difficulty_intermediate	Intermediate
+difficulty_advanced	Advanced
+difficulty_expert	Expert
+difficulty_gm	GM Level
+difficulty_variable	Variable
+difficulty_your_picks	Your picks
+# --- Puzzle themes
+theme_mate_in_1	Mate in 1
+theme_mate_in_1_description	Find the single move that delivers checkmate.
+theme_mate_in_2	Mate in 2
+theme_mate_in_2_description	Two-move combinations leading to checkmate.
+theme_mate_in_3	Mate in 3
+theme_mate_in_3_description	Calculate three moves ahead to force mate.
+theme_mate_in_4	Mate in 4
+theme_mate_in_4_description	Deep four-move sequences ending in checkmate.
+theme_mate_in_5	Mate in 5
+theme_mate_in_5_description	Five-move sequences that demand precise calculation.
+theme_fork	Fork
+theme_fork_description	Attack two pieces simultaneously with one move.
+theme_pin	Pin
+theme_pin_description	Restrict a piece that shields a more valuable one.
+theme_skewer	Skewer
+theme_skewer_description	Attack a valuable piece forcing it to expose another.
+theme_discovered_attack	Discovered Attack
+theme_discovered_attack_description	Unmask a hidden attack by moving a blocking piece.
+theme_discovered_check	Discovered Check
+theme_discovered_check_description	Reveal a hidden check by moving a blocking piece.
+theme_double_check	Double Check
+theme_double_check_description	Deliver check from two pieces at once, forcing the king to move.
+theme_sacrifice	Sacrifice
+theme_sacrifice_description	Give up material to gain a decisive advantage.
+theme_back_rank_mate	Back Rank Mate
+theme_back_rank_mate_description	Exploit a king trapped on the back rank.
+theme_hanging_piece	Hanging Piece
+theme_hanging_piece_description	Capture an undefended piece.
+theme_deflection	Deflection
+theme_deflection_description	Lure a defending piece away from its duty.
+theme_attraction	Attraction
+theme_attraction_description	Lure an enemy piece onto a square where it becomes vulnerable.
+theme_clearance	Clearance
+theme_clearance_description	Move a piece out of the way to clear a square or line.
+theme_intermezzo	Intermezzo
+theme_intermezzo_description	Insert an urgent in-between move before continuing your plan.
+theme_trapped_piece	Trapped Piece
+theme_trapped_piece_description	Trap an enemy piece with no safe squares to escape to.
+theme_capturing_defender	Capturing the Defender
+theme_capturing_defender_description	Remove the piece that defends a key square or piece.
+theme_zugzwang	Zugzwang
+theme_zugzwang_description	Any move worsens your opponent's position — force them to move.
+theme_quiet_move	Quiet Move
+theme_quiet_move_description	Spot the subtle move that wins without checks or captures.
+theme_defensive_move	Defensive Move
+theme_defensive_move_description	Find the best defensive resource against your opponent's threats.
+theme_advanced_pawn	Advanced Pawn
+theme_advanced_pawn_description	Exploit a pawn that has pushed deep into enemy territory.
+theme_promotion	Promotion
+theme_promotion_description	Push a pawn all the way to promotion.
+theme_kingside_attack	Kingside Attack
+theme_kingside_attack_description	Storm the kingside to expose the enemy king.
+theme_queenside_attack	Queenside Attack
+theme_queenside_attack_description	Launch a pawn storm against the queenside.
+theme_exposed_king	Exposed King
+theme_exposed_king_description	Exploit a king left without pawn cover or safe squares.
+theme_attacking_f2_f7	Attacking f2/f7
+theme_attacking_f2_f7_description	Target the weak f2/f7 pawn early in the game.
+theme_opera_mate	Opera Mate
+theme_opera_mate_description	A classic back-rank mate with the king pinned by a bishop.
+theme_pillsburys_mate	Pillsbury's Mate
+theme_pillsburys_mate_description	A knight-and-rook checkmate pattern on the back rank.
+theme_pawn_endgame	Pawn Endgame
+theme_pawn_endgame_description	Convert a pure pawn ending with precise technique.
+theme_rook_endgame	Rook Endgame
+theme_rook_endgame_description	Master rook endings, the most common type of endgame.
+theme_bishop_endgame	Bishop Endgame
+theme_bishop_endgame_description	Navigate an endgame decided by bishops.
+theme_knight_endgame	Knight Endgame
+theme_knight_endgame_description	Navigate an endgame decided by knights.
+theme_queen_endgame	Queen Endgame
+theme_queen_endgame_description	Navigate an endgame decided by queens.
+theme_queen_rook_endgame	Queen & Rook Endgame
+theme_queen_rook_endgame_description	Coordinate queen and rook in a heavy-piece endgame.
+theme_other_endgame	Other Endgame
+theme_other_endgame_description	Endgame puzzles that don't fit a more specific pattern below.
+theme_opening	Opening
+theme_opening_description	Seize the initiative in the opening phase.
+theme_middlegame	Middlegame
+theme_middlegame_description	Middlegame puzzles that don't fit a more specific pattern below.
+theme_favorites	Favorites
+theme_favorites_description	Puzzles you've marked as favorites.
+# --- Puzzle tags without a category of their own
+tag_advantage	Advantage
+tag_crushing	Crushing
+tag_equality	Equality
+tag_master	Master Game
+tag_master_vs_master	Master vs Master
+tag_super_gm	Super GM
+tag_short	Short
+tag_long	Long
+tag_very_long	Very Long
+tag_one_move	One Move
+tag_castling	Castling
+tag_en_passant	En Passant
+tag_interference	Interference
+tag_collinear_move	Collinear Move
+tag_under_promotion	Underpromotion
+tag_mate	Checkmate
+tag_hook_mate	Hook Mate
+tag_anastasia_mate	Anastasia's Mate
+tag_arabian_mate	Arabian Mate
+tag_balestra_mate	Balestra Mate
+tag_blind_swine_mate	Blind Swine Mate
+tag_boden_mate	Boden's Mate
+tag_corner_mate	Corner Mate
+tag_double_bishop_mate	Double Bishop Mate
+tag_dovetail_mate	Dovetail Mate
+tag_epaulette_mate	Epaulette Mate
+tag_kill_box_mate	Kill Box Mate
+tag_morphys_mate	Morphy's Mate
+tag_smothered_mate	Smothered Mate
+tag_swallowstail_mate	Swallow's Tail Mate
+tag_triangle_mate	Triangle Mate
+tag_vukovic_mate	Vukovic Mate
+tag_endgame	Endgame
+tag_x_ray_attack	X-Ray Attack
+# --- Not carried over (Apple Watch / widget only, unused, or replaced by the statistics.* keys)
+-	app.name
+-	Special Selfmate puzzles
+-	statistics.immersive.widget.title
+-	statistics.immersive.widget.subtitle
+-	%@  %@
+-	·
+-	
+-	Activity
+-	Solve a puzzle to start tracking your activity.
+-	This month
+-	This week
+-	Today
+-	Hints used
+-	Date
+-	♚
+-	settings.about
+-	settings.attributions.chessAssets

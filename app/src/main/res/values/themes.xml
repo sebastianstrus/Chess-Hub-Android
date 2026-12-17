@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- The app draws its own animated splash screen, so the one of the system is empty and has the same colour. -->
+    <style name="Theme.ChessHub" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/gold</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+    </style>
+</resources>

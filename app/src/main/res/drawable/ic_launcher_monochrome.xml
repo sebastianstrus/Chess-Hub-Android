@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- King silhouette for themed icons; drawn in the coordinates of the 1024 px icon artwork. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.086"
+        android:scaleY="0.086"
+        android:translateX="9.97"
+        android:translateY="11.3">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M496,214 L528,214 Q518,232 520,244 Q536,246 553,237 L553,273 Q536,264 521,267 Q522,280 534,292 L490,292 Q502,280 503,267 Q488,264 471,273 L471,237 Q488,246 504,244 Q506,232 496,214 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M444,306 L580,306 Q591,306 588,318 L568,392 L456,392 L436,318 Q433,306 444,306 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M458,406 L566,406 Q572,418 566,426 Q591,430 591,443 Q591,456 566,456 L458,456 Q434,456 434,443 Q434,430 458,426 Q452,418 458,406 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M468,470 L556,470 C556,540 566,590 584,634 L440,634 C458,590 468,540 468,470 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M436,648 L588,648 Q592,664 608,676 Q632,694 626,724 L398,724 Q392,694 416,676 Q432,664 436,648 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M402,738 L622,738 Q631,738 631,747 L631,768 Q631,777 622,777 L402,777 Q393,777 393,768 L393,747 Q393,738 402,738 Z" />
+    </group>
+</vector>

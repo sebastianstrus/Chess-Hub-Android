@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only what Android itself draws. The interface takes its colours from ui/theme/Color.kt. -->
+<resources>
+    <color name="background">#FF0A0A0C</color>
+    <color name="surface_elevated">#FF18181F</color>
+    <color name="gold">#FFC9A84C</color>
+</resources>

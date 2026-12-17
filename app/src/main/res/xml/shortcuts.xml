@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:icon="@drawable/ic_shortcut_daily"
+        android:shortcutDisabledMessage="@string/shortcut_daily_description"
+        android:shortcutId="daily_puzzle"
+        android:shortcutLongLabel="@string/shortcut_daily_long"
+        android:shortcutShortLabel="@string/shortcut_daily_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="chesshub://daily-puzzle"
+            android:targetClass="com.sebastianstrus.chesshub.MainActivity"
+            android:targetPackage="com.sebastianstrus.chesshub" />
+    </shortcut>
+
+    <shortcut
+        android:icon="@drawable/ic_shortcut_ar"
+        android:shortcutDisabledMessage="@string/shortcut_ar_description"
+        android:shortcutId="augmented_reality"
+        android:shortcutLongLabel="@string/shortcut_ar_long"
+        android:shortcutShortLabel="@string/home_ar_title">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="chesshub://augmented-reality"
+            android:targetClass="com.sebastianstrus.chesshub.MainActivity"
+            android:targetPackage="com.sebastianstrus.chesshub" />
+    </shortcut>
+
+    <shortcut
+        android:icon="@drawable/ic_shortcut_rush"
+        android:shortcutDisabledMessage="@string/shortcut_rush_description"
+        android:shortcutId="puzzle_rush"
+        android:shortcutLongLabel="@string/shortcut_rush_long"
+        android:shortcutShortLabel="@string/rush_title">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="chesshub://puzzle-rush"
+            android:targetClass="com.sebastianstrus.chesshub.MainActivity"
+            android:targetPackage="com.sebastianstrus.chesshub" />
+    </shortcut>
+</shortcuts>
